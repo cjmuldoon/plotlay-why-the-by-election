@@ -1,0 +1,487 @@
+{
+ "byelections": 1625,
+ "held": {
+  "fed": 164,
+  "nsw": 498,
+  "vic": 172,
+  "qld": 312,
+  "sa": 191,
+  "wa": 262,
+  "nt": 29
+ },
+ "with_cause": {
+  "NSW": 498,
+  "South Australia": 189,
+  "Queensland": 311,
+  "Western Australia": 262,
+  "Victoria": 172,
+  "Federal": 164,
+  "Northern Territory": 29
+ },
+ "first": "1856-06-16",
+ "last": "2026-09-12",
+ "causes": {
+  "Resigned": 692,
+  "Elected for two seats": 9,
+  "Ministerial by-election": 133,
+  "Election void or unseated": 64,
+  "Insolvent or bankrupt": 49,
+  "Moved to another parliament or office": 167,
+  "Died": 464,
+  "Disqualified, expelled or seat declared vacant": 35,
+  "New seat": 12
+ },
+ "decades": {
+  "1850s": {
+   "n": 35,
+   "Died": 1,
+   "Resigned": 22,
+   "Ministerial by-election": 1,
+   "Moved to another parliament or office": 4,
+   "Election void or unseated": 2,
+   "Insolvent or bankrupt": 2,
+   "Disqualified, expelled or seat declared vacant": 1,
+   "Elected for two seats": 2,
+   "New seat": 0
+  },
+  "1860s": {
+   "n": 134,
+   "Died": 7,
+   "Resigned": 83,
+   "Ministerial by-election": 6,
+   "Moved to another parliament or office": 12,
+   "Election void or unseated": 6,
+   "Insolvent or bankrupt": 8,
+   "Disqualified, expelled or seat declared vacant": 3,
+   "Elected for two seats": 3,
+   "New seat": 6
+  },
+  "1870s": {
+   "n": 125,
+   "Died": 10,
+   "Resigned": 72,
+   "Ministerial by-election": 2,
+   "Moved to another parliament or office": 13,
+   "Election void or unseated": 9,
+   "Insolvent or bankrupt": 9,
+   "Disqualified, expelled or seat declared vacant": 5,
+   "Elected for two seats": 3,
+   "New seat": 2
+  },
+  "1880s": {
+   "n": 118,
+   "Died": 22,
+   "Resigned": 60,
+   "Ministerial by-election": 3,
+   "Moved to another parliament or office": 14,
+   "Election void or unseated": 1,
+   "Insolvent or bankrupt": 9,
+   "Disqualified, expelled or seat declared vacant": 4,
+   "Elected for two seats": 1,
+   "New seat": 4
+  },
+  "1890s": {
+   "n": 104,
+   "Died": 36,
+   "Resigned": 29,
+   "Ministerial by-election": 9,
+   "Moved to another parliament or office": 4,
+   "Election void or unseated": 8,
+   "Insolvent or bankrupt": 15,
+   "Disqualified, expelled or seat declared vacant": 3,
+   "Elected for two seats": 0,
+   "New seat": 0
+  },
+  "1900s": {
+   "n": 164,
+   "Died": 44,
+   "Resigned": 38,
+   "Ministerial by-election": 41,
+   "Moved to another parliament or office": 22,
+   "Election void or unseated": 12,
+   "Insolvent or bankrupt": 4,
+   "Disqualified, expelled or seat declared vacant": 3,
+   "Elected for two seats": 0,
+   "New seat": 0
+  },
+  "1910s": {
+   "n": 148,
+   "Died": 50,
+   "Resigned": 35,
+   "Ministerial by-election": 32,
+   "Moved to another parliament or office": 21,
+   "Election void or unseated": 5,
+   "Insolvent or bankrupt": 1,
+   "Disqualified, expelled or seat declared vacant": 4,
+   "Elected for two seats": 0,
+   "New seat": 0
+  },
+  "1920s": {
+   "n": 71,
+   "Died": 31,
+   "Resigned": 23,
+   "Ministerial by-election": 10,
+   "Moved to another parliament or office": 3,
+   "Election void or unseated": 2,
+   "Insolvent or bankrupt": 0,
+   "Disqualified, expelled or seat declared vacant": 2,
+   "Elected for two seats": 0,
+   "New seat": 0
+  },
+  "1930s": {
+   "n": 108,
+   "Died": 63,
+   "Resigned": 13,
+   "Ministerial by-election": 20,
+   "Moved to another parliament or office": 8,
+   "Election void or unseated": 2,
+   "Insolvent or bankrupt": 1,
+   "Disqualified, expelled or seat declared vacant": 1,
+   "Elected for two seats": 0,
+   "New seat": 0
+  },
+  "1940s": {
+   "n": 95,
+   "Died": 57,
+   "Resigned": 13,
+   "Ministerial by-election": 9,
+   "Moved to another parliament or office": 14,
+   "Election void or unseated": 2,
+   "Insolvent or bankrupt": 0,
+   "Disqualified, expelled or seat declared vacant": 0,
+   "Elected for two seats": 0,
+   "New seat": 0
+  },
+  "1950s": {
+   "n": 77,
+   "Died": 53,
+   "Resigned": 10,
+   "Ministerial by-election": 0,
+   "Moved to another parliament or office": 10,
+   "Election void or unseated": 3,
+   "Insolvent or bankrupt": 0,
+   "Disqualified, expelled or seat declared vacant": 1,
+   "Elected for two seats": 0,
+   "New seat": 0
+  },
+  "1960s": {
+   "n": 68,
+   "Died": 42,
+   "Resigned": 17,
+   "Ministerial by-election": 0,
+   "Moved to another parliament or office": 6,
+   "Election void or unseated": 3,
+   "Insolvent or bankrupt": 0,
+   "Disqualified, expelled or seat declared vacant": 0,
+   "Elected for two seats": 0,
+   "New seat": 0
+  },
+  "1970s": {
+   "n": 57,
+   "Died": 15,
+   "Resigned": 29,
+   "Ministerial by-election": 0,
+   "Moved to another parliament or office": 10,
+   "Election void or unseated": 3,
+   "Insolvent or bankrupt": 0,
+   "Disqualified, expelled or seat declared vacant": 0,
+   "Elected for two seats": 0,
+   "New seat": 0
+  },
+  "1980s": {
+   "n": 96,
+   "Died": 15,
+   "Resigned": 67,
+   "Ministerial by-election": 0,
+   "Moved to another parliament or office": 10,
+   "Election void or unseated": 4,
+   "Insolvent or bankrupt": 0,
+   "Disqualified, expelled or seat declared vacant": 0,
+   "Elected for two seats": 0,
+   "New seat": 0
+  },
+  "1990s": {
+   "n": 77,
+   "Died": 6,
+   "Resigned": 60,
+   "Ministerial by-election": 0,
+   "Moved to another parliament or office": 8,
+   "Election void or unseated": 2,
+   "Insolvent or bankrupt": 0,
+   "Disqualified, expelled or seat declared vacant": 1,
+   "Elected for two seats": 0,
+   "New seat": 0
+  },
+  "2000s": {
+   "n": 47,
+   "Died": 4,
+   "Resigned": 41,
+   "Ministerial by-election": 0,
+   "Moved to another parliament or office": 2,
+   "Election void or unseated": 0,
+   "Insolvent or bankrupt": 0,
+   "Disqualified, expelled or seat declared vacant": 0,
+   "Elected for two seats": 0,
+   "New seat": 0
+  },
+  "2010s": {
+   "n": 57,
+   "Died": 3,
+   "Resigned": 43,
+   "Ministerial by-election": 0,
+   "Moved to another parliament or office": 5,
+   "Election void or unseated": 0,
+   "Insolvent or bankrupt": 0,
+   "Disqualified, expelled or seat declared vacant": 6,
+   "Elected for two seats": 0,
+   "New seat": 0
+  },
+  "2020s": {
+   "n": 44,
+   "Died": 5,
+   "Resigned": 37,
+   "Ministerial by-election": 0,
+   "Moved to another parliament or office": 1,
+   "Election void or unseated": 0,
+   "Insolvent or bankrupt": 0,
+   "Disqualified, expelled or seat declared vacant": 1,
+   "Elected for two seats": 0,
+   "New seat": 0
+  }
+ },
+ "eras": {
+  "1856-1900": {
+   "n": 534,
+   "counts": {
+    "Resigned": 275,
+    "Elected for two seats": 9,
+    "Ministerial by-election": 22,
+    "Election void or unseated": 27,
+    "Insolvent or bankrupt": 45,
+    "Moved to another parliament or office": 50,
+    "Died": 78,
+    "Disqualified, expelled or seat declared vacant": 16,
+    "New seat": 12
+   },
+   "pct": {
+    "Resigned": 51.5,
+    "Elected for two seats": 1.7,
+    "Ministerial by-election": 4.1,
+    "Election void or unseated": 5.1,
+    "Insolvent or bankrupt": 8.4,
+    "Moved to another parliament or office": 9.4,
+    "Died": 14.6,
+    "Disqualified, expelled or seat declared vacant": 3.0,
+    "New seat": 2.2
+   }
+  },
+  "1901-1950": {
+   "n": 573,
+   "counts": {
+    "Died": 245,
+    "Moved to another parliament or office": 68,
+    "Resigned": 113,
+    "Ministerial by-election": 111,
+    "Disqualified, expelled or seat declared vacant": 10,
+    "Election void or unseated": 22,
+    "Insolvent or bankrupt": 4
+   },
+   "pct": {
+    "Died": 42.8,
+    "Moved to another parliament or office": 11.9,
+    "Resigned": 19.7,
+    "Ministerial by-election": 19.4,
+    "Disqualified, expelled or seat declared vacant": 1.7,
+    "Election void or unseated": 3.8,
+    "Insolvent or bankrupt": 0.7
+   }
+  },
+  "1951-2000": {
+   "n": 375,
+   "counts": {
+    "Died": 130,
+    "Election void or unseated": 15,
+    "Resigned": 187,
+    "Moved to another parliament or office": 41,
+    "Disqualified, expelled or seat declared vacant": 2
+   },
+   "pct": {
+    "Died": 34.7,
+    "Election void or unseated": 4.0,
+    "Resigned": 49.9,
+    "Moved to another parliament or office": 10.9,
+    "Disqualified, expelled or seat declared vacant": 0.5
+   }
+  },
+  "2000-2026": {
+   "n": 148,
+   "counts": {
+    "Resigned": 121,
+    "Died": 12,
+    "Moved to another parliament or office": 8,
+    "Disqualified, expelled or seat declared vacant": 7
+   },
+   "pct": {
+    "Resigned": 81.8,
+    "Died": 8.1,
+    "Moved to another parliament or office": 5.4,
+    "Disqualified, expelled or seat declared vacant": 4.7
+   }
+  },
+  "1950-1959": {
+   "n": 77,
+   "counts": {
+    "Moved to another parliament or office": 10,
+    "Died": 53,
+    "Election void or unseated": 3,
+    "Resigned": 10,
+    "Disqualified, expelled or seat declared vacant": 1
+   },
+   "pct": {
+    "Moved to another parliament or office": 13.0,
+    "Died": 68.8,
+    "Election void or unseated": 3.9,
+    "Resigned": 13.0,
+    "Disqualified, expelled or seat declared vacant": 1.3
+   }
+  }
+ },
+ "wa_ministerial": {
+  "1890s": {
+   "ministerial": 9,
+   "all": 25
+  },
+  "1900s": {
+   "ministerial": 35,
+   "all": 62
+  },
+  "1910s": {
+   "ministerial": 17,
+   "all": 38
+  },
+  "1920s": {
+   "ministerial": 10,
+   "all": 18
+  },
+  "1930s": {
+   "ministerial": 20,
+   "all": 32
+  },
+  "1940s": {
+   "ministerial": 9,
+   "all": 21
+  },
+  "1950s": {
+   "ministerial": 0,
+   "all": 11
+  },
+  "1960s": {
+   "ministerial": 0,
+   "all": 9
+  },
+  "1970s": {
+   "ministerial": 0,
+   "all": 7
+  },
+  "1980s": {
+   "ministerial": 0,
+   "all": 16
+  },
+  "1990s": {
+   "ministerial": 0,
+   "all": 9
+  },
+  "2000s": {
+   "ministerial": 0,
+   "all": 7
+  },
+  "2010s": {
+   "ministerial": 0,
+   "all": 4
+  },
+  "2020s": {
+   "ministerial": 0,
+   "all": 3
+  }
+ },
+ "wa_ministerial_total": 100,
+ "wa_last_ministerial": "1947-04-17",
+ "war": [
+  {
+   "election_id": "nsw-1915-09-18-armidale",
+   "jurisdiction": "NSW",
+   "seat": "Armidale",
+   "vacated_by": "George Braund",
+   "detail": "Died on active service"
+  },
+  {
+   "election_id": "nsw-1915-09-25-willoughby",
+   "jurisdiction": "NSW",
+   "seat": "Willoughby",
+   "vacated_by": "Edward Larkin",
+   "detail": "Died on active service on 25 April 1915"
+  },
+  {
+   "election_id": "vic-1944-11-04-lowan",
+   "jurisdiction": "Victoria",
+   "seat": "Lowan",
+   "vacated_by": "Hamilton Lamb",
+   "detail": "Died in a Japanese prisoner of war camp on the Burma Railway"
+  },
+  {
+   "election_id": "wa-1945-greenough",
+   "jurisdiction": "Western Australia",
+   "seat": "Greenough",
+   "vacated_by": "",
+   "detail": "Declaration of seat as vacant, 27 September 1944, the sitting member John Verdun Newton (ALP) was reported missing in action (WWII), 14 January 1944"
+  }
+ ],
+ "deaths_by_year": {
+  "1910": 2,
+  "1911": 9,
+  "1912": 3,
+  "1913": 5,
+  "1914": 3,
+  "1915": 9,
+  "1916": 5,
+  "1917": 6,
+  "1918": 5,
+  "1919": 3,
+  "1920": 1,
+  "1921": 2,
+  "1922": 2,
+  "1923": 3,
+  "1924": 4
+ },
+ "insolvent": {
+  "n": 49,
+  "by_decade": {
+   "1850s": 2,
+   "1860s": 8,
+   "1870s": 9,
+   "1880s": 9,
+   "1890s": 15,
+   "1900s": 4,
+   "1910s": 1,
+   "1930s": 1
+  },
+  "by_jur": {
+   "NSW": 40,
+   "South Australia": 1,
+   "Queensland": 8
+  }
+ },
+ "disq_2010s": [
+  "fed-2017-12-02-new-england",
+  "fed-2018-03-17-batman",
+  "fed-2018-07-28-braddon",
+  "fed-2018-07-28-fremantle",
+  "fed-2018-07-28-longman",
+  "fed-2018-07-28-mayo"
+ ],
+ "sources": {
+  "Wikipedia list": 1426,
+  "members register": 23,
+  "WA Parliamentary Library": 176
+ }
+}
