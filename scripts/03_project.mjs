@@ -73,7 +73,7 @@ async function mapStep() {
     // how the shapes were chosen, in plain words, in the layer's credit (the Map key and every map picture show it)
     const n = (k) => counts[k].toLocaleString('en-AU');
     const dl2 = L.get(pid).dataLayers.find((d) => d.name === MAP);
-    dl2.attribution = `Shapes: ${n('exact')} on the boundaries in force at the time, ${n('nearest')} on the same seat's boundaries from the nearest year Plotlay holds, ${n('town')} as a point at the town of that name; ${n('none')} not placed. ${dl2.attribution || ''} ${CR}.`.trim();
+    dl2.attribution = `By-elections placed: ${n('exact')} on the boundaries in force at the time, ${n('nearest')} on the same seat's boundaries from the nearest year Plotlay holds, ${n('town')} at a point at the town of that name; ${n('none')} not placed. Two by-elections in one seat and year share one shape. ${dl2.attribution || ''} ${CR}.`.trim();
     fs.writeFileSync(path.join(B, 'app', 'map_methods.json'), JSON.stringify({ ...counts, linked: link.length }));
     return r;
 }
